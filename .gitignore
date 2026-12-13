@@ -1,0 +1,47 @@
+# EmailForensic — root .gitignore (Python + React monorepo)
+# Subdirectory rules also exist in Backend/.gitignore and Frontend/.gitignore;
+# these root rules cover secrets and artifacts at any depth without conflicting.
+
+# --- Secrets & environment files (example templates stay trackable) ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[oc]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node ---
+node_modules/
+coverage/
+logs/
+*.log
+
+# --- Test & browser temporary artifacts ---
+test-results/
+playwright-report/
+htmlcov/
+.coverage
+
+# --- Local database files & sensitive exports ---
+*.db
+*.sqlite
+*.sqlite3
+emailforensic_report.csv
+
+# --- OS / editor temporary files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*~

@@ -1,0 +1,18 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "EmailForensic backend: FastAPI service for AI-powered email threat detection, phishing analysis, and forensic intelligence"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.163.2",
+    "groq>=0.9.0",
+    "joblib>=1.3.0",
+    "mysql-connector-python>=9.0.0",
+    "pandas>=2.2.0",
+    "pydantic>=2.6.0",
+    "python-dotenv>=1.0.0",
+    "python-multipart>=0.0.9",
+    "scikit-learn==1.9.0",
+    "uvicorn>=0.28.0",
+]

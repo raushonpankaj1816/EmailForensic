@@ -1,0 +1,29 @@
+From: Microsoft Security <security-alert@micros0ft-support.example>
+To: user@example.com
+Reply-To: account-verify@secure-login.example
+Subject: URGENT: Your account will be suspended =?utf-8?b?4oCU?= verify
+ immediately
+Date: Wed, 09 Sep 2026 20:41:00 -0000
+Message-ID: <178898646065.308.14155739134215508985@localhost>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear Customer,
+
+URGENT ACTION REQUIRED.
+
+We detected unusual activity on your account. Your account will be suspended =
+within 24 hours unless you verify your identity immediately.
+
+Please verify your account by visiting:
+http://192.0.2.10/secure-login/verify-account?session=3D847392847239482739482=
+739482739482739
+
+Please confirm your username, password, OTP and other account information.
+
+If you do not complete verification immediately, your account may be blocked =
+and further action may be taken.
+
+Regards,
+Microsoft Account Security Team
